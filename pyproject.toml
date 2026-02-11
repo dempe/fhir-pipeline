@@ -1,0 +1,13 @@
+[project]
+name = "fhir-pipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fhir-resources>=8.2.0",
+    "flask>=3.1.2",
+    "jsonify>=0.5",
+    "requests>=2.32.5",
+    "anthropic>=0.42.0",
+]
